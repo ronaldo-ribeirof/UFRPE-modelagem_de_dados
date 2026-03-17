@@ -1,0 +1,71 @@
+route_id,from,to,time,distance
+0,Recife (PE),Florianopolis (SC),1.76,676.53
+1,Florianopolis (SC),Recife (PE),1.76,676.53
+2,Brasilia (DF),Florianopolis (SC),1.66,637.56
+3,Florianopolis (SC),Brasilia (DF),1.66,637.56
+4,Aracaju (SE),Salvador (BH),2.16,830.86
+5,Salvador (BH),Aracaju (SE),2.16,830.86
+6,Aracaju (SE),Campo Grande (MS),1.69,650.1
+7,Campo Grande (MS),Aracaju (SE),1.69,650.1
+8,Brasilia (DF),Aracaju (SE),1.11,425.98
+9,Aracaju (SE),Brasilia (DF),1.11,425.98
+10,Recife (PE),Sao Paulo (SP),1.26,486.52
+11,Sao Paulo (SP),Recife (PE),1.26,486.52
+12,Brasilia (DF),Campo Grande (MS),0.72,277.7
+13,Campo Grande (MS),Brasilia (DF),0.72,277.7
+14,Brasilia (DF),Sao Paulo (SP),0.67,257.81
+15,Sao Paulo (SP),Brasilia (DF),0.67,257.81
+16,Brasilia (DF),Salvador (BH),1.76,676.56
+17,Salvador (BH),Brasilia (DF),1.76,676.56
+18,Recife (PE),Natal (RN),0.58,222.67
+19,Natal (RN),Recife (PE),0.58,222.67
+20,Brasilia (DF),Natal (RN),1.43,550.69
+21,Natal (RN),Brasilia (DF),1.43,550.69
+22,Recife (PE),Salvador (BH),2.05,788.55
+23,Salvador (BH),Recife (PE),2.05,788.55
+24,Recife (PE),Campo Grande (MS),1.39,535.4
+25,Campo Grande (MS),Recife (PE),1.39,535.4
+26,Brasilia (DF),Recife (PE),0.63,242.21
+27,Recife (PE),Brasilia (DF),0.63,242.21
+28,Aracaju (SE),Sao Paulo (SP),1.02,392.76
+29,Sao Paulo (SP),Aracaju (SE),1.02,392.76
+30,Aracaju (SE),Natal (RN),0.46,176.33
+31,Natal (RN),Aracaju (SE),0.46,176.33
+32,Aracaju (SE),Recife (PE),1.44,555.74
+33,Recife (PE),Aracaju (SE),1.44,555.74
+34,Aracaju (SE),Rio de Janeiro (RJ),1.55,597.61
+35,Rio de Janeiro (RJ),Aracaju (SE),1.55,597.61
+36,Aracaju (SE),Florianopolis (SC),2.1,808.85
+37,Florianopolis (SC),Aracaju (SE),2.1,808.85
+38,Brasilia (DF),Rio de Janeiro (RJ),0.48,183.37
+39,Rio de Janeiro (RJ),Brasilia (DF),0.48,183.37
+40,Recife (PE),Rio de Janeiro (RJ),2.3,885.57
+41,Rio de Janeiro (RJ),Recife (PE),2.3,885.57
+42,Campo Grande (MS),Florianopolis (SC),1.49,573.81
+43,Florianopolis (SC),Campo Grande (MS),1.49,573.81
+44,Campo Grande (MS),Salvador (BH),1.36,522.34
+45,Salvador (BH),Campo Grande (MS),1.36,522.34
+46,Campo Grande (MS),Sao Paulo (SP),0.44,168.22
+47,Sao Paulo (SP),Campo Grande (MS),0.44,168.22
+48,Campo Grande (MS),Natal (RN),0.65,250.68
+49,Natal (RN),Campo Grande (MS),0.65,250.68
+50,Campo Grande (MS),Rio de Janeiro (RJ),2.09,806.48
+51,Rio de Janeiro (RJ),Campo Grande (MS),2.09,806.48
+52,Natal (RN),Rio de Janeiro (RJ),1.55,595.03
+53,Rio de Janeiro (RJ),Natal (RN),1.55,595.03
+54,Sao Paulo (SP),Salvador (BH),1.04,401.66
+55,Salvador (BH),Sao Paulo (SP),1.04,401.66
+56,Sao Paulo (SP),Natal (RN),0.85,327.55
+57,Natal (RN),Sao Paulo (SP),0.85,327.55
+58,Sao Paulo (SP),Rio de Janeiro (RJ),0.86,331.89
+59,Rio de Janeiro (RJ),Sao Paulo (SP),0.86,331.89
+60,Sao Paulo (SP),Florianopolis (SC),1.46,562.14
+61,Florianopolis (SC),Sao Paulo (SP),1.46,562.14
+62,Natal (RN),Salvador (BH),1.85,710.57
+63,Salvador (BH),Natal (RN),1.85,710.57
+64,Natal (RN),Florianopolis (SC),1.84,709.37
+65,Florianopolis (SC),Natal (RN),1.84,709.37
+66,Florianopolis (SC),Rio de Janeiro (RJ),1.21,466.3
+67,Rio de Janeiro (RJ),Florianopolis (SC),1.21,466.3
+68,Florianopolis (SC),Salvador (BH),2.44,937.77
+69,Salvador (BH),Florianopolis (SC),2.44,937.77

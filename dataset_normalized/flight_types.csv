@@ -1,0 +1,4 @@
+flight_type_id,flightType
+0,firstClass
+1,economic
+2,premium
