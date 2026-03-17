@@ -92,14 +92,6 @@ Nenhuma coluna não-chave depende de outra coluna não-chave
    - Normaliza conforme 3NF
    - Gera os arquivos em `dataset_normalized/`
 
-4. **Gerar relatório visual** (opcional):
-   ```bash
-   python gerar_relatorio_visual.py
-   ```
-   - Cria `RELATORIO_VISUAL.html`
-
----
-
 ## 📂 Estrutura
 
 ```
